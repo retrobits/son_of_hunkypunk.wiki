@@ -4,9 +4,9 @@ To add new interactive fiction stories to your library, download them from http:
 
 The following file extensions are recognized by Son of Hunky Punk:
 
-***.z1-z8,*.dat,*.zcode** = "Standard" Z-code files  
-***.zblb,*.zblorb** = Blorbed Z-code files  
-***.gam,*.t2,*.t3** = Tads game files  
+**\*.z1-z8,\*.dat,*.zcode** = "Standard" Z-code files  
+**\*.zblb,\*.zblorb** = Blorbed Z-code files  
+**\*.gam,\*.t2,\*.t3** = Tads game files  
 
 Currently Son of Hunky Punk does not support compressed archives such as zip, 7z, gz, etc. Many good file manager apps (Es File Explorer for example) can be used to extract the story files on your Android device.
 
