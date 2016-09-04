@@ -7,5 +7,5 @@ This is the wiki-page about the Android application "Son of Hunkypunk". The most
 1. [[Development Team|Development Team]]
 2. [[Enhancements|]]  
 3. [[Bug Fixes|]]    
-4. [[Documentation|]]
+4. [[Design Guidelines|]]
 
