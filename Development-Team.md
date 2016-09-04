@@ -5,11 +5,11 @@
 
 ***
 
-[Rafał Rzepecki](https://github.com/dividedmind) creator of the original Hunky Punk app in 2009
+[Rafał Rzepecki](https://github.com/dividedmind) creator of the original "Hunky Punk" app in 2009
 
 ***
 
-[Dan Vernon](https://github.com/retrobits) 
+[Dan Vernon](https://github.com/retrobits) began enhancing the app in 2011, released on Google Play as "Son of Hunky Punk"
 
 ***
 
